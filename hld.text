@@ -1,0 +1,32 @@
+investment-rag-chatbot/
+├── backend/
+│   ├── __init__.py
+│   ├── main.py                    # FastAPI app
+│   ├── config.py                  # Configuration
+│   ├── data_processor.py           # CSV → Chunks
+│   ├── supabase_manager.py         # Supabase operations
+│   ├── langchain_rag.py            # LangChain RAG logic
+│   ├── routes/
+│   │   ├── __init__.py
+│   │   ├── query.py                # /api/query endpoint
+│   │   ├── health.py               # /api/health endpoint
+│   │   └── funds.py                # /api/funds endpoint
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── logger.py               # Logging setup
+│   │   └── validators.py           # Input validation
+│   └── tests/
+│       ├── test_rag.py
+│       └── test_endpoints.py
+├── notebooks/
+│   └── demo.ipynb                  # Jupyter notebook demo
+├── data/
+│   ├── holdings.csv
+│   └── trades.csv
+├── frontend/                       # Lovable React app
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+├── requirements.txt
+├── vercel.json
+└── README.md

@@ -1,0 +1,21 @@
+{
+    "builds": [
+        {
+            "src": "main.py",
+            "use": "@vercel/python",
+            "config": {
+                "includeFiles": [
+                    "frontend/**",
+                    "trades.csv",
+                    "holdings.csv"
+                ]
+            }
+        }
+    ],
+    "routes": [
+        {
+            "src": "/(.*)",
+            "dest": "main.py"
+        }
+    ]
+}
